@@ -72,8 +72,8 @@ TILES = [
      "Nvidia delays its filing amid control weaknesses; US payrolls fall by 6,000.", "-2.37%", RED),
     ("CRYPTO · COINDESK", "Bitcoin rebounds to $44,600",
      "Recovery from a $41,400 low after a brutal week of forced selling.", "$44.6K", GOLD),
-    ("AI · JOINT STATEMENT", "AI finds crypto weaknesses",
-     "OpenAI and Anthropic say unreleased models found flaws.", "PQC BY 2027", BLUE),
+    ("AI · JOINT STATEMENT", "AI finds encryption flaws",
+     "Unreleased OpenAI and Anthropic models found the flaws.", "PQC BY 2027", BLUE),
     ("CHIPS · REUTERS", "TSMC: Arizona plan is $265bn",
      "Firm reaffirms its total, disputing a $365bn figure at the fifth fab groundbreaking.", "$265BN", NAVY),
     ("BANGLADESH · DGHS", "Measles toll reaches 1,414",
@@ -148,6 +148,8 @@ def main():
     d.text((W - 24 - d.textlength(right, font=font(BOLD, 16)), 56), right,
            font=font(BOLD, 16), fill=(255, 255, 255))
     margin, gap = 18, 10
+    # v2: surface the Bangladesh measles toll in the top row, Lebanon drops down
+    TILES[3], TILES[10] = TILES[10], TILES[3]
     draw_hero(d, margin, 98, W - 2 * margin, 210)
     top = 98 + 210 + gap
     cols, rows = 4, 4
